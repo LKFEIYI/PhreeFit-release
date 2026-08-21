@@ -1,8 +1,41 @@
-Here are the PhreeFit packages.
-Initialization: unzip the compressed file and double-click the executable file: "PhreeFit(.exe)".
+# PhreeFit
 
-For Mac (M1/M2): you may see that a terminal with some information occurs with PhreeFit. Just ignore it and do not close it. Please wait a few minutes when starting for the first time, as your Mac might need to verify the security of software from unknown sources. Please try installing/updating the Xcode Command Line Tools if the software cannot be opened or the terminal reports any errors.
-When the executable files (or compressed) are downloaded from the Internet, MacOS will add a head (com.apple.quarantine) to each file. Then, the files are considered unsafe.You can use teminal and input "cd" to enter the folder containing PhreeFit (folder) and MacosX (folder), which is like what we have done today, input cd and paste the full path of the folder behind cd.
-Then, input "xattr -r -d com.apple.quarantine PhreeFit/" to remove those heads in the executable files. After that, you can double-click the PhreeFit executable file to start. For the first run, Mac will check and prepare the program. So you may wait for a few minutes.
+PhreeFit is a desktop application for fitting and analyzing surface complexation models (SCMS). It is designed for parameter optimization, result visualization, and sensitivity analysis of titration and adsorption experiment data.
 
-I put two examples in the folder "example", including the titration data of acetic acid from Prof. Jeremy Fein and the titration data of an alkaline biochar (3-4 basic sites). The second example contains the raw titration data and the data ready for PhreeFit. It is recommended to use "simple_davies_for_titration.dat" for fitting titration data.
+
+## Key Features
+
+- Titration and general SCM analysis workflows.
+- Support for NEM, CCM, and CD-MUSIC surface complexation models.
+- Differential Evolution, Dual Annealing, and Nelder–Mead optimization algorithms.
+- Configurable initial values and fitting bounds for all parameters, including surface sites, reaction constants, charge parameters, and capacitance parameters.
+- Parameter sensitivity analysis.
+
+## Installation
+
+The PhreeFit installation packages include the components required to run the application. You do not need to configure a Python environment or compile the source code.
+
+### macOS
+
+Supported platform: Macs with Apple silicon, including M1, M2, M3, and M4 processors.
+
+1. Download `PhreeFit-1.0.0-arm64.dmg`.
+2. Double-click the DMG file to open it.
+3. Drag `PhreeFit` into the `Applications` folder.
+4. Open PhreeFit from the Applications folder.
+
+If macOS reports that it cannot verify the developer when the application is opened for the first time, confirm that the package came from a trusted PhreeFit release, then go to **System Settings → Privacy & Security** and select **Open Anyway**.
+
+> The current DMG is built for arm64 and does not support Intel-based Macs.
+
+### Windows
+
+Supported platform: 64-bit Windows 10 or Windows 11.
+
+1. Download the Windows installer whose filename ends in `setup.exe`.
+2. Double-click the installer and follow the setup wizard.
+3. Start PhreeFit from the Start menu or desktop shortcut.
+4. To uninstall PhreeFit, open **Settings → Apps → Installed apps**, locate PhreeFit, and select **Uninstall**.
+
+If Microsoft Defender SmartScreen displays a warning during installation, first confirm that the installer came from a trusted PhreeFit release, then follow the Windows prompts to continue.
+
